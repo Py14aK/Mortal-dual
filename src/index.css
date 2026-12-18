@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Big Shoulders Display", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-ink-canvas: #0D0F14;
+  --color-ink-surface: #151923;
+  --color-ink-elevated: #1D2230;
+  --color-ink-border: #2B3245;
+  --color-ink-paper: #F4F1EA;
+  --color-ink-muted: #9BA3B8;
+  --color-ink-crimson: #E11D48;
+  --color-ink-amber: #F59E0B;
+  --color-ink-cryo: #38BDF8;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    background-color: var(--color-ink-canvas);
+    color: var(--color-ink-paper);
+    font-family: var(--font-sans);
+  }
+
+  button:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]) {
+    cursor: pointer;
+  }
+}
+
+.comic-frame {
+  border: 2px solid #07080B;
+  box-shadow: 4px 4px 0 #07080B;
+}
+
+.comic-halftone {
+  background-image: radial-gradient(rgba(244, 241, 234, 0.05) 1px, transparent 1px);
+  background-size: 8px 8px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom slim studio scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0D0F14;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2B3245;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3F4A65;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Ink Kombat",
+  "description": "A bold-ink cel-shaded 2-player fighting game with unique elemental projectiles, directional combo sequences, finishing moves, dynamic HUD, and a resizable multi-artifact AI studio featuring Nano Banana 3 art generation, Genie 4 playable worlds, and Gemini 4 Carbon deep strategy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
